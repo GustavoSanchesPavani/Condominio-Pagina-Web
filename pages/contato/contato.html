@@ -1,0 +1,127 @@
+<section class="secao secao-cinza" id="contato">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-12">
+                <h2 class="titulo-secao">Entre em Contato</h2>
+                <p class="subtitulo-secao">Solicite informações exclusivas sobre nossos empreendimentos</p>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <form class="formulario-contato" id="formContato">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="nome" class="form-label">Nome *</label>
+                            <input type="text" class="form-control" id="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" class="form-control" id="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="telefone" class="form-label">Telefone *</label>
+                            <div class="input-group">
+                                <span class="input-group-text">+55</span>
+                                <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="cidade" class="form-label">Cidade *</label>
+                            <input type="text" class="form-control" id="cidade" placeholder="Sua cidade" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <label for="estado" class="form-label">Estado *</label>
+                            <select class="form-select" id="estado" required>
+                                <option value="" selected disabled>Selecione seu estado</option>
+                                <option value="AC">Acre</option>
+                                <option value="AL">Alagoas</option>
+                                <option value="AP">Amapá</option>
+                                <option value="AM">Amazonas</option>
+                                <option value="BA">Bahia</option>
+                                <option value="CE">Ceará</option>
+                                <option value="DF">Distrito Federal</option>
+                                <option value="ES">Espírito Santo</option>
+                                <option value="GO">Goiás</option>
+                                <option value="MA">Maranhão</option>
+                                <option value="MT">Mato Grosso</option>
+                                <option value="MS">Mato Grosso do Sul</option>
+                                <option value="MG">Minas Gerais</option>
+                                <option value="PA">Pará</option>
+                                <option value="PB">Paraíba</option>
+                                <option value="PR">Paraná</option>
+                                <option value="PE">Pernambuco</option>
+                                <option value="PI">Piauí</option>
+                                <option value="RJ">Rio de Janeiro</option>
+                                <option value="RN">Rio Grande do Norte</option>
+                                <option value="RS">Rio Grande do Sul</option>
+                                <option value="RO">Rondônia</option>
+                                <option value="RR">Roraima</option>
+                                <option value="SC">Santa Catarina</option>
+                                <option value="SP">São Paulo</option>
+                                <option value="SE">Sergipe</option>
+                                <option value="TO">Tocantins</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-4"></div>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <label class="form-label">Em qual canal você prefere receber nosso contato?</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="canalContato" id="emailCanal" value="email" checked>
+                                <label class="form-check-label" for="emailCanal">
+                                    E-mail
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="canalContato" id="whatsappCanal" value="whatsapp">
+                                <label class="form-check-label" for="whatsappCanal">
+                                    WhatsApp
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="canalContato" id="ligacaoCanal" value="ligacao">
+                                <label class="form-check-label" for="ligacaoCanal">
+                                    Ligação
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <label class="form-label">Em qual momento do dia você prefere ser contatado? Prometemos respeitar o seu tempo.</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="momentoContato" id="manha" value="manha">
+                                <label class="form-check-label" for="manha">
+                                    Manhã
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="momentoContato" id="tarde" value="tarde" checked>
+                                <label class="form-check-label" for="tarde">
+                                    Tarde
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="momentoContato" id="noite" value="noite">
+                                <label class="form-check-label" for="noite">
+                                    Noite
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="btn botao-contato-grande">Enviar Solicitação</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>

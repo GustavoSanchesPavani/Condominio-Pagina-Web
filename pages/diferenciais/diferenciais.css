@@ -1,0 +1,34 @@
+.diferencial {
+    text-align: center;
+    padding: 40px 25px;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.diferencial:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    background-color: var(--branco);
+}
+
+.icone-diferencial {
+    font-size: 3.5rem;
+    color: var(--dourado);
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+
+.diferencial:hover .icone-diferencial {
+    transform: scale(1.1);
+}
+
+.diferencial h4 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--cinza-escuro);
+}
+
+.diferencial p {
+    color: var(--cinza-medio);
+    font-size: 1.05rem;
+}

@@ -1,0 +1,323 @@
+:root {
+    --dourado: #c9a96e;
+    --dourado-escuro: #b8965a;
+    --cinza-escuro: #1a1a1a;
+    --cinza-medio: #333;
+    --cinza-claro: #f5f5f5;
+    --branco: #ffffff;
+    --preto: #000000;
+    --amarelo: #FFD700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--cinza-escuro);
+    scroll-behavior: smooth;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Header */
+.cabecalho {
+    background-color: rgba(26, 26, 26, 0.95);
+    padding: 18px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+}
+
+.cabecalho.scrolled {
+    background-color: rgba(26, 26, 26, 0.98);
+    padding: 12px 0;
+}
+
+.logo {
+    max-height: 60px;
+    width: auto;
+    transition: all 0.3s ease;
+}
+
+.menu-principal .nav-link {
+    color: var(--branco) !important;
+    font-weight: 500;
+    margin: 0 12px;
+    transition: all 0.3s;
+    font-size: 1.05rem;
+    position: relative;
+}
+
+.menu-principal .nav-link:hover {
+    color: var(--dourado) !important;
+}
+
+.menu-principal .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--dourado);
+    transition: width 0.3s ease;
+}
+
+.menu-principal .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Footer */
+.rodape {
+    background-color: var(--cinza-escuro);
+    color: var(--branco);
+    padding: 70px 0 25px;
+}
+
+.rodape h5 {
+    color: var(--dourado);
+    margin-bottom: 25px;
+    font-size: 1.4rem;
+}
+
+.rodape a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 1.05rem;
+}
+
+.rodape a:hover {
+    color: var(--dourado);
+}
+
+.rodape ul li {
+    margin-bottom: 10px;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 15px;
+}
+
+.rede-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.rede-social:hover {
+    background-color: var(--dourado);
+    transform: translateY(-3px);
+}
+
+.direitos-autorais {
+    border-top: 1px solid #444;
+    padding-top: 25px;
+    margin-top: 50px;
+    text-align: center;
+    color: #999;
+    font-size: 1rem;
+}
+
+/* Estilos Globais para Seções */
+.secao {
+    padding: 120px 0;
+}
+
+.secao-cinza {
+    background-color: var(--cinza-claro);
+}
+
+.titulo-secao {
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--cinza-escuro);
+    position: relative;
+}
+
+.titulo-secao::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--dourado);
+}
+
+.subtitulo-secao {
+    font-size: 1.3rem;
+    color: var(--cinza-medio);
+    margin-bottom: 50px;
+    font-weight: 400;
+}
+
+.destaque-nome {
+    color: var(--dourado);
+    font-weight: 900;
+}
+
+.texto-destaque {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--cinza-escuro);
+    margin-bottom: 25px;
+}
+
+.botao-contato {
+    background-color: var(--dourado);
+    color: var(--branco);
+    padding: 16px 40px;
+    border-radius: 0;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.botao-contato:hover {
+    background-color: var(--dourado-escuro);
+    color: var(--branco);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.botao-contato-grande {
+    background-color: var(--dourado);
+    color: var(--branco);
+    padding: 18px 50px;
+    border-radius: 0;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.botao-contato-grande:hover {
+    background-color: var(--dourado-escuro);
+    color: var(--branco);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.botao-voltar {
+    background-color: var(--cinza-medio);
+    color: var(--branco);
+    padding: 12px 30px;
+    border-radius: 0;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 30px;
+    border: none;
+}
+
+.botao-voltar:hover {
+    background-color: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+.botao-rota {
+    background-color: #4285F4;
+    color: var(--branco);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+}
+
+.botao-rota:hover {
+    background-color: #3367D6;
+    color: var(--branco);
+    transform: translateY(-2px);
+}
+
+.sombra-elegante {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Parallax Global */
+.secao-parallax {
+    height: 600px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    color: var(--branco);
+    text-align: center;
+    position: relative;
+}
+
+.titulo-parallax {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    letter-spacing: 1px;
+}
+
+.subtitulo-parallax {
+    font-size: 1.5rem;
+    font-weight: 300;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    .cabecalho .logo {
+        max-height: 50px;
+    }
+
+    .titulo-secao {
+        font-size: 2.5rem;
+    }
+    
+    .secao {
+        padding: 80px 0;
+    }
+    
+    .secao-parallax {
+        background-attachment: scroll;
+        height: 400px;
+    }
+    
+    .titulo-parallax {
+        font-size: 2.5rem;
+    }
+}

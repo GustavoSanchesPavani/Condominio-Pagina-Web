@@ -1,0 +1,43 @@
+.formulario-contato {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--cinza-escuro);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.form-control, .form-select {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.05rem;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--dourado);
+    box-shadow: 0 0 0 0.2rem rgba(201, 169, 110, 0.25);
+}
+
+.form-check-label {
+    font-size: 1.05rem;
+    color: var(--cinza-medio);
+    margin-left: 8px;
+}
+
+.form-check-input:checked {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+}
+
+@media (max-width: 768px) {
+    .formulario-contato {
+        padding: 25px;
+    }
+}
