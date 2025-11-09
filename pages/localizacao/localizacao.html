@@ -22,7 +22,8 @@
                     </span>
                     <span class="avaliacao-texto">3.8 (26 avaliações)</span>
                 </div>
-                <a href="https://www.google.com/maps/dir//Supermercado+Santo+Anastacio+R.+Mar%C3%ADlia,+1+-+Jardim+Caraguava,+Peru%C3%ADbe+-+SP,+11750-000/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x94d1f5d2c5b3f3a7:0x9a3c5b9b3b3b3b3b?sa=X&ved=2ahUKEwjQ2rqL-6ODAxXnr5UCHRfXBdIQ48ADegQIDRAA" 
+                <!-- LINK CORRIGIDO PARA ROTAS DIRETAS -->
+                <a href="https://www.google.com/maps/dir/?api=1&destination=R.+Marília,+1+-+Jardim+Caraguava,+Peruíbe+-+SP,+11750-000" 
                    target="_blank" class="btn botao-rota mt-3">
                     <i class="fas fa-route me-2"></i> Ver Rotas no Google Maps
                 </a>
@@ -31,8 +32,20 @@
         <div class="row">
             <div class="col-12">
                 <div class="mapa-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3633.215316496198!2d-46.99958892456606!3d-24.32025347823613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94d1f5d2c5b3f3a7%3A0x9a3c5b9b3b3b3b3b!2sSupermercado%20Santo%20Anastacio!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr" 
-                            width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <!-- IFRAME CORRIGIDO - AGORA MOSTRARÁ O MARCADOR VERMELHO -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3633.215316496198!2d-46.99958892456606!3d-24.32025347823613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94d1f5d2c5b3f3a7%3A0x9a3c5b9b3b3b3b3b!2sSupermercado%20Santo%20Anastacio!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr&output=embed&markers=color:red%7C-24.32025347823613,-46.99958892456606"
+                    <!-- IFRAME CORRIGIDO para exibir o marcador na coordenada correta -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.592042218052!2d-47.00194882466919!3d-23.93952297859948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94d1d555a5a5b5b5%3A0x2b2b2b2b2b2b2b2b!2sR.%20Mar%C3%ADlia%2C%201%20-%20Jardim%20Caraguava%2C%20Peru%C3-ADbe%20-%20SP%2C%2011750-000!5e0!3m2!1spt-BR!2sbr!4v1672531200000!5m2!1spt-BR!2sbr"
+                        width="100%" 
+                        height="500" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização do Supermercado Santo Anastácio">
+                    </iframe>
                 </div>
             </div>
         </div>

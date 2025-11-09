@@ -1,3 +1,4 @@
+// ===== CONFIGURAÇÃO DAS SEÇÕES =====
 // Array com todas as seções a serem carregadas - CAMINHO CORRETO PARA SUA ESTRUTURA
 const sections = [
     'pages/inicio/inicio',
@@ -10,7 +11,8 @@ const sections = [
     'pages/contato/contato'
 ];
 
-// Função para carregar uma seção
+// ===== FUNÇÃO PRINCIPAL PARA CARREGAR SEÇÕES =====
+// Função para carregar uma seção individual
 async function loadSection(sectionPath) {
     try {
         const response = await fetch(`${sectionPath}.html`);
@@ -25,6 +27,7 @@ async function loadSection(sectionPath) {
     }
 }
 
+// ===== CARREGAMENTO DO CSS DAS SEÇÕES =====
 // Função para carregar o CSS de uma seção
 function loadSectionCSS(sectionPath) {
     const cssPath = `${sectionPath}.css`;
@@ -34,10 +37,12 @@ function loadSectionCSS(sectionPath) {
     document.head.appendChild(link);
 }
 
+// ===== CARREGAMENTO DE TODAS AS SEÇÕES =====
 // Carrega todas as seções quando a página abre
 async function loadAllSections() {
     const mainContent = document.getElementById('main-content');
     
+    // Itera sobre cada seção definida no array
     for (const section of sections) {
         // Carrega o HTML da seção
         const sectionHTML = await loadSection(section);
@@ -47,13 +52,15 @@ async function loadAllSections() {
         loadSectionCSS(section);
     }
     
-    // Inicializa todas as funcionalidades após carregar
+    // ===== INICIALIZAÇÃO DAS FUNCIONALIDADES =====
+    // Inicializa todas as funcionalidades após carregar todo o conteúdo
     initSmoothScroll();
     initHeaderScroll();
     initContactForm();
     initAnimations();
 }
 
+// ===== SCROLL SUAVE ENTRE SEÇÕES =====
 // Navegação suave entre seções
 function initSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -63,7 +70,7 @@ function initSmoothScroll() {
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
                     window.scrollTo({
-                        top: target.offsetTop - 80,
+                        top: target.offsetTop - 80, // Ajuste para o header fixo
                         behavior: 'smooth'
                     });
                 }
@@ -72,6 +79,7 @@ function initSmoothScroll() {
     });
 }
 
+// ===== EFEITO DE SCROLL NO HEADER =====
 // Efeito de scroll no header
 function initHeaderScroll() {
     window.addEventListener('scroll', function() {
@@ -84,7 +92,8 @@ function initHeaderScroll() {
     });
 }
 
-// Validação do formulário
+// ===== VALIDAÇÃO DO FORMULÁRIO =====
+// Validação do formulário de contato
 function initContactForm() {
     const form = document.getElementById('formContato');
     if (form) {
@@ -96,6 +105,7 @@ function initContactForm() {
     }
 }
 
+// ===== ANIMAÇÕES DE ENTRADA =====
 // Animação de entrada para elementos
 function initAnimations() {
     const observer = new IntersectionObserver((entries) => {
@@ -107,6 +117,7 @@ function initAnimations() {
         });
     }, { threshold: 0.1 });
 
+    // Elementos que receberão animação
     const animatedElements = document.querySelectorAll('.diferencial, .galeria-item, .depoimento-card, .protecao-item');
     
     animatedElements.forEach(el => {
@@ -117,5 +128,6 @@ function initAnimations() {
     });
 }
 
+// ===== INICIALIZAÇÃO DA PÁGINA =====
 // Inicia tudo quando a página carrega
 document.addEventListener('DOMContentLoaded', loadAllSections);
